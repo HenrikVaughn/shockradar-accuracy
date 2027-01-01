@@ -6,25 +6,25 @@
 
 <!-- SHOCKRADAR_ACCURACY_START -->
 ## Live forecast accuracy (automatically updated)
-**Latest generated forecast:** 2026-12-31 at 00:00 UTC.  **Catalog checked:** 2026-12-31 03:58 UTC.
+**Latest generated forecast:** 2027-01-01 at 00:00 UTC.  **Catalog checked:** 2027-01-01 04:12 UTC.
 
 **Only finished windows are scored.** Each forecast is archived unchanged before evaluation; scores use the current USGS M4.5+ catalog after an extra 24-hour reporting buffer.
 
 | Horizon | Scored issues | Poisson NLL / issue ↓ | Top 5% M4.5+ hit rate | Top 5% M5+ hit rate | Top 5% M6+ hit rate |
 | :-- | --: | --: | --: | --: | --: |
-| 1 day | 66 | 76.21 | 78.5% | 77.4% | 81.0% |
-| 7 days | 60 | 318.71 | 69.5% | 71.9% | 85.5% |
+| 1 day | 67 | 75.89 | 78.3% | 77.3% | 81.8% |
+| 7 days | 61 | 317.72 | 69.5% | 72.3% | 85.6% |
 
 **Probability-based accuracy at a fixed 10% threshold** (cumulative across all scored cells):
 
 | Horizon | Magnitude | Accuracy* | Recall | Precision | Balanced accuracy | Brier ↓ |
 | :-- | :-- | --: | --: | --: | --: | --: |
-| 1d | M4.5+ | 98.3% | 52.4% | 16.4% | 75.5% | 0.00487 |
-| 1d | M5+ | 99.7% | 17.8% | 13.6% | 58.8% | 0.00164 |
-| 1d | M6+ | 100.0% | 4.8% | 50.0% | 52.4% | 0.00012 |
-| 7d | M4.5+ | 94.4% | 79.5% | 29.8% | 87.1% | 0.01731 |
-| 7d | M5+ | 97.3% | 55.0% | 20.1% | 76.4% | 0.00851 |
-| 7d | M6+ | 99.9% | 11.5% | 23.1% | 55.7% | 0.00080 |
+| 1d | M4.5+ | 98.3% | 52.5% | 16.3% | 75.5% | 0.00484 |
+| 1d | M5+ | 99.7% | 17.8% | 13.7% | 58.8% | 0.00165 |
+| 1d | M6+ | 100.0% | 4.5% | 50.0% | 52.3% | 0.00012 |
+| 7d | M4.5+ | 94.4% | 79.3% | 29.5% | 87.1% | 0.01725 |
+| 7d | M5+ | 97.3% | 55.4% | 20.4% | 76.6% | 0.00854 |
+| 7d | M6+ | 99.9% | 11.4% | 23.1% | 55.7% | 0.00080 |
 
 Event counts before publication are shown in DAILY.md. Publication can lag the nominal 00:00 issue cutoff. This is not an earthquake warning service.
 
